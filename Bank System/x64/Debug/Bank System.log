@@ -1,0 +1,54 @@
+﻿  Admin.cpp
+  AdminManager.cpp
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(62,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'AdminManager.cpp')
+  
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(82,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'AdminManager.cpp')
+  
+  Bank System.cpp
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(62,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'Bank%20System.cpp')
+  
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(82,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'Bank%20System.cpp')
+  
+  Client.cpp
+  ClientManager.cpp
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(62,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'ClientManager.cpp')
+  
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(82,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'ClientManager.cpp')
+  
+  DataEntry.cpp
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(62,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'DataEntry.cpp')
+  
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(82,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'DataEntry.cpp')
+  
+  DataSourceInterface.cpp
+  Employee.cpp
+  EmployeeManager.cpp
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(62,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'EmployeeManager.cpp')
+  
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(82,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'EmployeeManager.cpp')
+  
+  FileManager.cpp
+  FilesHelper.cpp
+  Parser.cpp
+  Person.cpp
+  Screens.cpp
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(62,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'Screens.cpp')
+  
+C:\Users\osama\source\repos\BankSystem\Bank System\DataEntry.h(82,13): warning C4566: character represented by universal-character-name '\u2265' cannot be represented in the current code page (1252)
+  (compiling source file 'Screens.cpp')
+  
+  Validation.cpp
+  Generating Code...
+C:\Users\osama\source\repos\BankSystem\Bank System\Screens.h(72,1): warning C4715: 'Screens::loginAs': not all control paths return a value
+  Bank System.vcxproj -> C:\Users\osama\source\repos\BankSystem\x64\Debug\Bank System.exe
